@@ -1,0 +1,13 @@
+Eksperimen,Model,Dimensi,Var PCA8 (%),Train Sil,Test Sil,Test DBI,Test CHI,Fit (s),Ambig 40mph (%)
+Exp A: Original Features,K-Means + PCA,31,87.53,0.1743,0.1829,1.9371,5893.9,0.124,
+Exp A: Original Features,GMM Diagonal + PCA,31,87.53,0.0669,0.0708,2.0428,4670.9,1.029,
+Exp A: Original Features,"Fuzzy C-Means (m=1,25)",31,87.53,0.1947,0.2102,1.685,6197.5,0.363,55.5
+Exp B: Engineered Features (M1+M3),K-Means + PCA,39,85.98,0.3127,0.311,1.5315,4812.0,0.127,
+Exp B: Engineered Features (M1+M3),GMM Diagonal + PCA,39,85.98,0.2478,0.2467,1.6642,2889.2,1.906,
+Exp B: Engineered Features (M1+M3),"Fuzzy C-Means (m=1,25)",39,85.98,0.2059,0.2053,1.6487,5199.8,0.485,31.53
+Exp C: Selected Features (Orig),K-Means + PCA,16,90.88,0.1693,0.1777,1.798,6255.4,0.124,
+Exp C: Selected Features (Orig),GMM Diagonal + PCA,16,90.88,0.0298,0.0299,2.0799,2209.6,1.418,
+Exp C: Selected Features (Orig),"Fuzzy C-Means (m=1,25)",16,90.88,0.2089,0.2188,1.6004,6584.2,0.298,52.39
+Exp D: Engineered + Selected,K-Means + PCA,24,88.39,0.3048,0.3051,1.4039,4998.7,0.118,
+Exp D: Engineered + Selected,GMM Diagonal + PCA,24,88.39,0.2944,0.2931,1.5011,4733.5,0.269,
+Exp D: Engineered + Selected,"Fuzzy C-Means (m=1,25)",24,88.39,0.2089,0.2055,1.6346,5252.4,0.466,28.41

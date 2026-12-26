@@ -1,0 +1,7 @@
+Skenario_Uji,Mean_ARI,Std_ARI,Mean_Test_Sil,Label_Flip_Persen
+Multi-Seed (10 Seeds Acak),1.0,0.0,0.3751,0.0
+Bootstrap End-to-End (5x 80% Train),0.9937,0.0048,0.3726,0.37
+Gaussian Noise 5x (sigma=0.05),0.9989,0.0003,0.374,0.04
+Gaussian Noise 5x (sigma=0.10),0.997,0.0005,0.3712,0.14
+Gaussian Noise 5x (sigma=0.25),0.9747,0.0022,0.3513,1.05
+Gaussian Noise 5x (sigma=0.50),0.899,0.0025,0.302,3.78

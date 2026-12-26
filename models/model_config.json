@@ -1,0 +1,28 @@
+{
+  "project_id": "B01",
+  "milestone": "Milestone 6 (Minggu 13) - Advanced Hyperparameter Tuning & Model Selection",
+  "final_model": "Tuned Hybrid Outlier-Gated K-Means++",
+  "excluded_target_col": "collision_severity",
+  "n_selected_features": 20,
+  "best_hyperparameters": {
+    "n_pca": 6,
+    "K": 3,
+    "q_gate": 0.99,
+    "n_init": 12,
+    "seed": 42
+  },
+  "cv_sil_mean": 0.3679,
+  "cv_sil_std": 0.0083,
+  "cv_dbi_mean": 1.2014,
+  "cv_dbi_std": 0.035,
+  "test_sil": 0.3751,
+  "test_dbi": 1.192,
+  "test_chi": 7554.4,
+  "test_outlier_pct": 0.93,
+  "test_outlier_fs_pct": 50.0,
+  "test_baseline_fs_pct": 26.3,
+  "pca_var_pct": 85.02,
+  "total_trials": 62,
+  "total_cv_fits": 310,
+  "elapsed_sec": 346.32
+}

@@ -1,0 +1,16 @@
+Dimensi_Segmen,Segmen,N_Test,N_Sub,Mean_Sil_A1,Neg_Sil_A1_Persen,Mean_Sil_C3,FCM_Ambigu_lt070_Persen,Persen_Fatal_Serious
+Batas Kecepatan,20 mph,3993,579,0.3658,0.69,0.1993,1.53,23.37
+Batas Kecepatan,30 mph,9949,1480,0.3581,0.74,0.2164,3.94,24.29
+Batas Kecepatan,40 mph,1735,232,0.2063,2.59,0.1747,16.31,27.32
+Batas Kecepatan,50 mph,933,152,0.0973,2.63,0.0597,12.43,30.65
+Batas Kecepatan,60 mph,2534,395,0.2566,0.0,0.2384,8.52,36.39
+Batas Kecepatan,70 mph,1161,162,0.3318,1.23,0.308,7.58,26.53
+Keparahan Insiden,Fatal (1),288,47,0.2787,0.0,0.2069,11.11,100.0
+Keparahan Insiden,Serious (2),5052,736,0.3064,0.68,0.204,6.97,100.0
+Keparahan Insiden,Slight (3),14965,2217,0.3252,0.99,0.2118,5.16,0.0
+Area Geografis,Urban (1),13441,1984,0.3481,0.71,0.2091,3.81,24.02
+Area Geografis,Rural (2),6863,1016,0.2647,1.28,0.2112,9.37,30.76
+Klaster A1,Klaster C0,3994,608,0.2521,0.16,0.2311,8.11,31.42
+Klaster A1,Klaster C1,682,101,0.1467,15.84,0.2099,5.13,42.08
+Klaster A1,Klaster C2,2245,310,0.1945,3.23,0.0281,16.12,27.26
+Klaster A1,Klaster C3,13384,1981,0.3691,0.0,0.2317,3.25,23.8

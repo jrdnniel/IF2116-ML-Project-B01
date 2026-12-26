@@ -1,0 +1,5 @@
+Model,Mean Val Silhouette,Std Val Silhouette,Mean Val DBI
+K-Means + PCA (8D) [M1],0.205,0.0283,1.6745
+GMM Diagonal + PCA (8D) [M2],0.1463,0.0183,2.0568
+GMM Full + PCA (8D) [M2],0.1059,0.0171,2.2401
+Fuzzy C-Means (m=1.25) [M2],0.2144,0.0164,1.6431

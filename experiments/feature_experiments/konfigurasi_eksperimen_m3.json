@@ -1,0 +1,13 @@
+{
+  "project_id": "B01",
+  "milestone": "Milestone 3 (Minggu 10)",
+  "dataset": "dft-road-casualty-statistics-collision-2025.csv",
+  "seed_acak": 42,
+  "proporsi_uji": 0.2,
+  "jumlah_klaster_k": 4,
+  "dimensi_pca": 8,
+  "ukuran_sampel_silhouette": 3000,
+  "variance_threshold": 0.02,
+  "correlation_threshold": 0.85,
+  "knn_spatial_k": 20
+}

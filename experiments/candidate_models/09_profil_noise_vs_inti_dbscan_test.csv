@@ -1,0 +1,4 @@
+Kelompok DBSCAN,Populasi Test,Mean Speed Limit (mph),Mean Korban,Mean Rasio Korban/Kend,Mean Indeks Bahaya,Fatal/Serious (%)
+Noise / Anomali Ekstrem (-1),259 (1.28%),49.42,4.01,2.43,1.58,54.83
+Klaster Inti 0 (Utama),"20,028 (98.64%)",35.67,1.22,0.75,1.09,25.94
+Klaster Inti 1 (Sekunder),18 (0.09%),28.33,3.0,3.0,0.5,11.11

@@ -1,0 +1,8 @@
+Konfigurasi Ablasi,Dimensi,KM Test Sil,KM Test DBI,GMM Test Sil,GMM Test DBI,FCM Ambig 40mph (%)
+Acuan M1/M2 (35D Penuh),35,0.3522,1.3041,0.336,1.6802,33.83
+M1 Terpilih (20D Var+Corr),20,0.1697,1.8488,0.115,2.2215,26.05
+M1_Sel + log_kepadatan_spasial_knn (21D),21,0.1659,1.8083,0.1309,2.0332,34.35
+M1_Sel + interaksi_kecepatan_bahaya (21D),21,0.3297,1.453,0.2697,2.1115,43.63
+M1_Sel + indikator_malam_akhir_pekan (21D),21,0.1936,1.6821,0.2144,1.7355,35.62
+M1_Sel + log_kompleksitas_insiden (21D),21,0.3199,1.3659,0.3049,1.4464,16.31
+"Exp D Lengkap (M1_Sel + 4 Fitur M3, 24D)",24,0.3051,1.4039,0.2931,1.5011,28.41

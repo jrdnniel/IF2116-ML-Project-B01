@@ -1,0 +1,9 @@
+Tahap,Nama Model,Keluarga Algoritma,Train Silhouette,Test Silhouette,Train DBI,Test DBI,Train CHI,Test CHI,Waktu Fit (s),Catatan Khusus
+Milestone 1,"1. Baseline K-Means (Tanpa PCA, 35D)",Single Partitioning (Raw Space),0.1216,0.1247,2.2519,2.255,11644.2,3514.8,0.188,Acuan UTS (Partisi Keras)
+Milestone 1,"2. K-Means + PCA (8 Komponen, 85.64% Var)",Single Partitioning (PCA Space),0.3434,0.3522,1.2882,1.3041,13301.3,3997.2,0.073,Acuan UTS (Partisi Keras)
+Milestone 1,3. Bisecting K-Means + PCA (8 Komponen),Divisive Hierarchical (PCA Space),0.218,0.2223,1.3002,1.7258,23467.9,5874.4,0.142,Acuan UTS (Partisi Keras)
+Milestone 1,4. Ward Hierarchical + PCA (8 Komponen),Agglomerative Linkage (PCA Space),0.223,0.2199,1.6701,1.6874,15969.2,4981.7,0.309,Acuan UTS (Partisi Keras)
+Milestone 2,"5. GMM Diagonal + PCA (8D, K=4)",Probabilistic Mixture (Diagonal),0.3322,0.336,1.6907,1.6802,11601.9,3487.1,0.469,"BIC=1,488,571; Test LL=-9.138"
+Milestone 2,"6. GMM Full Covariance + PCA (8D, K=4)",Probabilistic Mixture (Elliptical),0.2155,0.2176,2.2387,2.2099,8895.4,2681.4,1.049,"BIC=1,191,076 (Terbaik); Test LL=-7.292"
+Milestone 2,"7. Fuzzy C-Means + PCA (8D, K=4, m=1.25)",Soft Partitioning (Fuzzy),0.2226,0.2215,1.6126,1.6293,16113.4,5027.0,0.327,FPC=0.8323; Ambiguitas Uji=13.69%
+Milestone 2,"8. DBSCAN + PCA (8D, eps=1.7, ms=20)",Density-Based (cKDTree),0.3867,0.387,0.7096,0.689,201.9,71.3,9.137,2 Klaster Inti + 1.28% Noise (Fatal/Serious Noise=54.83%)

@@ -1,0 +1,12 @@
+Fitur,Tipe,Missing/Sentinel (%),Mean,Median,IQR,Skewness,Status Analisis
+latitude,Numerik Asli,0.0,52.376,51.888,1.862,1.116,Stabil (skala RobustScaler)
+longitude,Numerik Asli,0.0,-1.22,-1.134,1.978,-0.537,Stabil (skala RobustScaler)
+speed_limit,Numerik Asli,0.0,35.755,30.0,10.0,1.041,Stabil (skala RobustScaler)
+number_of_vehicles,Numerik Asli,0.0,1.813,2.0,1.0,1.742,Stabil (skala RobustScaler)
+number_of_casualties,Numerik Asli,0.0,1.261,1.0,0.0,59.991,Skewness ekstrem (>3) — perlu transformasi log
+urban_or_rural_area,Kategorikal Asli,0.001,,1.0,,,2 kategori unik (cek varians rendah & multikolinearitas OHE)
+road_type,Kategorikal Asli,1.936,,6.0,,,5 kategori unik (cek varians rendah & multikolinearitas OHE)
+light_conditions,Kategorikal Asli,1.586,,1.0,,,4 kategori unik (cek varians rendah & multikolinearitas OHE)
+weather_conditions,Kategorikal Asli,5.621,,1.0,,,7 kategori unik (cek varians rendah & multikolinearitas OHE)
+road_surface_conditions,Kategorikal Asli,1.948,,1.0,,,5 kategori unik (cek varians rendah & multikolinearitas OHE)
+collision_severity,Kategorikal Asli,0.0,,3.0,,,3 kategori unik (cek varians rendah & multikolinearitas OHE)

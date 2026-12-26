@@ -1,0 +1,4 @@
+Kategori_Diagnostik,Jumlah_Sampel,Proporsi_Persen,Rata2_Sil_A1,Rata2_Margin_d1_d2,Rata2_Speed_mph,Rata2_Korban,Rata2_Kendaraan,Rata2_Bahaya,Persen_40_50mph,Persen_Fatal_Serious
+Salah Klaster (s < 0),27,0.9,-0.0554,0.9182,36.7,2.19,3.07,1.07,37.04,18.52
+Perbatasan / Ambigu (0 <= s < 0.25),737,24.57,0.164,0.744,42.6,1.64,2.03,1.3,42.06,29.85
+Terkelompok Baik (s >= 0.25),2236,74.53,0.3758,0.5063,33.8,1.1,1.71,1.05,2.86,24.96

@@ -1,0 +1,3 @@
+Kelompok,N_Test,Proporsi_Persen,Mean_Speed_mph,Mean_Korban,Mean_Kendaraan,Persen_Urban,Persen_Gelap,Persen_Fatal_Serious
+Inlier Core (<= q0.99),20117,99.07,35.7,1.22,1.8,66.5,26.5,26.08
+Outlier Gate (> q0.99),188,0.93,48.2,4.8,2.81,37.2,34.0,50.0

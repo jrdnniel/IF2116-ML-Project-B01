@@ -1,0 +1,5 @@
+Skenario,Model,Mean_Sil,Std_Sil,Mean_ARI,Min_ARI
+Multi-Seed (10 Seeds),A1 (Single-Seed KM),0.2567,0.0573,0.7458,0.4506
+Multi-Seed (10 Seeds),C3 (Hybrid Gated KM),0.2098,0.0,1.0,1.0
+Bootstrap (5x 80% Train),A1 (Single-Seed KM),0.249,0.0661,0.6965,0.3648
+Bootstrap (5x 80% Train),C3 (Hybrid Gated KM),0.2098,0.0,0.9996,0.9993

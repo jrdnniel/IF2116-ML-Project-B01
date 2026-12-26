@@ -1,0 +1,5 @@
+Klaster,Jumlah_Test,Proporsi_Persen,Mean_Speed_mph,Mean_Korban,Mean_Kendaraan,Persen_Urban,Persen_Gelap,Persen_Jalan_Licin,Persen_Fatal_Serious
+Klaster C0,4656,22.93,58.7,1.55,1.9,6.2,26.6,31.7,33.72
+Klaster C1,6795,33.46,31.0,1.16,1.79,78.7,3.2,18.1,23.3
+Klaster C2,3440,16.94,21.6,1.11,1.73,98.8,25.5,15.4,21.54
+Klaster C3,5414,26.66,31.3,1.21,1.8,81.3,56.4,28.4,26.71

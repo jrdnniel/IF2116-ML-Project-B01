@@ -1,0 +1,100 @@
+{
+  "project_id": "B01",
+  "milestone": "Milestone 7 (Minggu 14) - Explainability, Reproducibility & Project Finalization",
+  "dataset_sha256": "e699c19bdb82e47e449b6f3381ac87631865f6a31cef118c9955ba80ca870e2b",
+  "excluded_target_col": "collision_severity",
+  "n_selected_features": 20,
+  "python_version": "3.12.3",
+  "libraries": {
+    "numpy": "2.1.3",
+    "pandas": "2.2.3",
+    "scipy": "1.15.2",
+    "matplotlib": "3.10.0"
+  },
+  "final_model_test_sil": 0.3751,
+  "final_model_test_dbi": 1.192,
+  "final_model_test_chi": 7554.4,
+  "pca_var_pct": 85.02,
+  "error_distribution_thr015": {
+    "neg_sil_pct": 3.2,
+    "borderline_pct": 7.97,
+    "well_clustered_pct": 88.83
+  },
+  "error_distribution_thr025": {
+    "neg_sil_pct": 3.2,
+    "borderline_pct": 18.83,
+    "well_clustered_pct": 77.97
+  },
+  "top5_features": [
+    {
+      "Fitur": "speed_limit",
+      "Kontribusi_Persen": 17.92,
+      "Kontribusi_L2_Persen": 24.38
+    },
+    {
+      "Fitur": "rasio_korban_per_kendaraan",
+      "Kontribusi_Persen": 17.49,
+      "Kontribusi_L2_Persen": 20.77
+    },
+    {
+      "Fitur": "log_kompleksitas_insiden",
+      "Kontribusi_Persen": 14.46,
+      "Kontribusi_L2_Persen": 19.42
+    },
+    {
+      "Fitur": "number_of_casualties",
+      "Kontribusi_Persen": 9.31,
+      "Kontribusi_L2_Persen": 7.94
+    },
+    {
+      "Fitur": "number_of_vehicles",
+      "Kontribusi_Persen": 6.0,
+      "Kontribusi_L2_Persen": 4.04
+    }
+  ],
+  "robustness": [
+    {
+      "Skenario_Uji": "Multi-Seed (10 Seeds Acak)",
+      "Mean_ARI": 1.0,
+      "Std_ARI": 0.0,
+      "Mean_Test_Sil": 0.3751,
+      "Label_Flip_Persen": 0.0
+    },
+    {
+      "Skenario_Uji": "Bootstrap End-to-End (5x 80% Train)",
+      "Mean_ARI": 0.9937,
+      "Std_ARI": 0.0048,
+      "Mean_Test_Sil": 0.3726,
+      "Label_Flip_Persen": 0.37
+    },
+    {
+      "Skenario_Uji": "Gaussian Noise 5x (sigma=0.05)",
+      "Mean_ARI": 0.9989,
+      "Std_ARI": 0.0003,
+      "Mean_Test_Sil": 0.374,
+      "Label_Flip_Persen": 0.04
+    },
+    {
+      "Skenario_Uji": "Gaussian Noise 5x (sigma=0.10)",
+      "Mean_ARI": 0.997,
+      "Std_ARI": 0.0005,
+      "Mean_Test_Sil": 0.3712,
+      "Label_Flip_Persen": 0.14
+    },
+    {
+      "Skenario_Uji": "Gaussian Noise 5x (sigma=0.25)",
+      "Mean_ARI": 0.9747,
+      "Std_ARI": 0.0022,
+      "Mean_Test_Sil": 0.3513,
+      "Label_Flip_Persen": 1.05
+    },
+    {
+      "Skenario_Uji": "Gaussian Noise 5x (sigma=0.50)",
+      "Mean_ARI": 0.899,
+      "Std_ARI": 0.0025,
+      "Mean_Test_Sil": 0.302,
+      "Label_Flip_Persen": 3.78
+    }
+  ],
+  "elapsed_sec": 25.71
+}

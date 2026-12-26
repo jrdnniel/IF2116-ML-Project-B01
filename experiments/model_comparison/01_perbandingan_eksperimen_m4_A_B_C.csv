@@ -1,0 +1,12 @@
+Kode,Grup_Eksperimen,Model,Representasi,Train_Sil,Test_Sil,Test_DBI,Test_CHI,Min_Klaster_Persen,Fit_Time_s,Catatan_Domain
+A1,Exp A (Baseline M3),K-Means (Single Seed),M3-21D + LinPCA 8D,0.3195,0.3199,1.3659,5311.3,3.36,0.161,-
+A2,Exp A (Baseline M3),GMM Diagonal,M3-21D + LinPCA 8D,0.3022,0.3049,1.4464,5057.0,3.5,0.327,-
+A3,Exp A (Baseline M3),Fuzzy C-Means (m=1.25),M3-21D + LinPCA 8D,0.3156,0.3166,1.4002,5300.1,3.79,0.299,Ambig40=16.31%
+B1,Exp B (DSR + LinPCA),K-Means++ Multi-Start,DSR-18D + LinPCA 8D,0.1278,0.1278,1.9532,3177.0,22.64,1.63,-
+B2,Exp B (DSR + KPCA),K-Means++ Multi-Start,DSR-18D + KPCA 8D,0.1666,0.1594,1.8795,3491.5,16.94,1.624,-
+B3,Exp B (DSR + KPCA),GMM Full Covariance,DSR-18D + KPCA 8D,0.1322,0.1322,2.1043,2971.0,17.12,0.953,-
+B4,Exp B (DSR + KPCA),Fuzzy C-Means (m=1.25),DSR-18D + KPCA 8D,0.1641,0.1555,1.863,3455.5,21.29,0.504,Ambig40=51.82%
+C1,Exp C (Advanced Model),K-Medoids CLARA (L1),M3-21D + LinPCA 8D,0.1743,0.1684,1.7466,4875.2,13.19,0.044,-
+C2,Exp C (Adv Model+Rep),K-Medoids CLARA (L1),DSR-18D + KPCA 8D,0.0965,0.0982,2.393,2285.7,19.24,0.038,-
+C3,Exp C (Hybrid 2-Stage),Hybrid Gated K-Means,M3-21D + LinPCA 8D,0.2148,0.2098,1.5217,5649.9,14.23,1.418,"Out=1.88%, FS=41.5%, CoreSil=0.2182"
+C4,Exp C (Hybrid+DSR-KPCA),Hybrid Gated K-Means,DSR-18D + KPCA 8D,0.1666,0.1593,1.88,3491.2,17.03,1.588,"Out=2.19%, FS=13.7%, CoreSil=0.1628"

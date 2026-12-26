@@ -1,0 +1,8 @@
+Kelompok,Fitur,Alasan_Domain
+Kontinu (Rank-Gauss),"latitude, longitude",Lokasi geografis kecelakaan; ditransformasi Quantile-Normal agar sebaran spasial tidak mendominasi ekstrem.
+Kontinu (Rank-Gauss),"speed_limit, skor_risiko_kinetik",Menangkap energi benturan proporsional v^2 * (1 + log1p(korban)) untuk membedakan keparahan kinetik.
+Kontinu (Rank-Gauss),"log_kompleksitas_insiden, rasio_korban_kendaraan",Menetralkan skewness ekstrem number_of_casualties (59.99) sekaligus menjaga informasi tabrakan beruntun.
+Kontinu (Rank-Gauss),"skor_bahaya_lingkungan, siklus_jam_sin/cos",Agregasi risiko lingkungan (gelap+cuaca+licin+simpang) dan kontinuitas siklus 24 jam.
+Kontinu (Rank-Gauss),log_kepadatan_spasial,Kepadatan hotspot lokal via cKDTree (k=20) yang di-fit eksklusif pada Training Set (bebas leakage).
+Biner Domain (0.85x),"koridor_urban_rendah, transisi_40_50, cepat_60_70",Memisahkan secara eksplisit zona transisi 40-50 mph yang sebelumnya paling ambigu pada M2-M3.
+Biner Domain (0.85x),"is_rural, is_fatal_serious, is_dark, is_wet_slippery, is_junction",Indikator biner risiko inti yang ringkas menggantikan 26 kolom OHE berdimensi jarang.
